@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>H2system Кыргызстан</title>
+<meta name="description" content="Смог в Бишкеке и водородные генераторы H2system для автомобилей, автобусов и спецтехники.">
+<meta name="theme-color" content="#060d18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060d18'/%3E%3Cpath d='M16 5c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z' fill='%23ff9a45'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="robots" content="noindex">
+<script src="gate.js"></script>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <img data-k="city" src="media/city/city.jpg" srcset="media/city/city-m.jpg 960w, media/city/city.jpg 1920w" sizes="100vw" alt="" class="on">
+  <img data-k="road" src="media/city/road.jpg" srcset="media/city/road-m.jpg 960w, media/city/road.jpg 1920w" sizes="100vw" alt="">
+  <img data-k="mount" src="media/city/mount.jpg" srcset="media/city/mount-m.jpg 960w, media/city/mount.jpg 1920w" sizes="100vw" alt="">
+  <canvas id="smog"></canvas>
+</div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="H2system, в начало"><img src="media/logo-dark.svg" alt="H2system" width="600" height="324"></a>
+  <nav class="menu" aria-label="Разделы">
+    <a href="#air">Воздух</a><a href="#unit">Установка</a><a href="#panel">Панель</a><a href="#fleet">На технике</a><a href="#docs">Документы</a>
+  </nav>
+  <div class="top__r">
+    <button class="btn btn--line" id="show" type="button">Во весь экран</button>
+    <a class="btn" href="#contact">Связаться</a>
+  </div>
+</header>
+
+<main>
+<section class="s hero" id="top" data-bg="city" data-smog="1">
+  <div class="in">
+    <h1>8 декабря Бишкек был первым в мире по загрязнению воздуха</h1>
+    <div class="hero__b">
+      <p>H2system ставит на автомобили водородные генераторы, чтобы топливо сгорало полнее, а вредного выхлопа было меньше.</p>
+      <div class="aqi"><b>521</b><span>пик индекса IQAir за день,<br>уровень «Опасно»</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="air" data-bg="city" data-smog=".85">
+  <div class="in air">
+    <div class="air__l rise">
+      <h2>Индекс почти втрое выше, чем у второго места</h2>
+      <p class="lead">Вечером 8 декабря PM2.5 в воздухе было 192 мкг/м³. Это почти в 40 раз выше среднегодовой нормы ВОЗ. 15&nbsp;декабря город снова стал первым, с индексом 188.</p>
+      <p class="src">По датчикам в районах в тот день было от 99 до 197. Источники: <a href="https://24.kg/article/bishkek-zatyanulo-smogom-gorozhane-zhaluyutsya-na-zapah-gari" target="_blank" rel="noopener">24.kg, 8 декабря</a>, <a href="https://24.kg/article/bishkek-stal-liderom-mirovogo-antirejtinga-po-smogu" target="_blank" rel="noopener">24.kg, 15 декабря</a>, <a href="https://novosti.kg/2026/12/bishkek-vozglavil-spisok-gorodov-s-samym-gryaznym-vozduhom-v-mire/" target="_blank" rel="noopener">novosti.kg</a>.</p>
+    </div>
+    <div class="plate rank rise">
+      <h3>Индекс IQAir, 8 декабря 2026</h3>
+      <ol>
+        <li class="hot" style="--v:521"><b>Бишкек</b><i></i><span>521</span></li>
+        <li style="--v:186"><b>Карачи</b><i></i><span>186</span></li>
+        <li style="--v:183"><b>Дакка</b><i></i><span>183</span></li>
+        <li style="--v:178"><b>Лахор</b><i></i><span>178</span></li>
+        <li style="--v:176"><b>Кабул</b><i></i><span>176</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="sources" data-bg="road" data-smog=".6">
+  <div class="in srcs">
+    <h2 class="rise">Около 30% смога даёт транспорт</h2>
+    <div class="plate mixbox rise">
+      <ul class="mix">
+        <li style="--v:48"><b>45–50%</b><span>Частные дома на твёрдом топливе</span></li>
+        <li style="--v:30" class="hot"><b>30%</b><span>Транспорт</span></li>
+        <li style="--v:10"><b>10%</b><span>ТЭЦ</span></li>
+        <li style="--v:10"><b>10%</b><span>Другое</span></li>
+      </ul>
+      <div class="facts">
+        <p><b>1,8 млн</b> машин и другой техники зарегистрировано в стране</p>
+        <p><b>80%</b> и больше из них старше 15 лет</p>
+        <p><b>19:00</b> пик загрязнения, время вечерних пробок</p>
+      </div>
+    </div>
+    <p class="src rise">Доли: оценка подкаста «Зелёный чай», <a href="https://24.kg/article/doma-mashiny-i-tec-chto-zagryaznyaet-vozduh-bishkeka" target="_blank" rel="noopener">24.kg, 10 декабря 2026</a>. Транспорт: <a href="https://24.kg/obschestvo/356185_staryiy_avtopark_usilivaet_smog_vkyirgyizstane_chto_pridumali_chinovniki/" target="_blank" rel="noopener">24.kg, 26 декабря 2025</a>.</p>
+  </div>
+</section>
+
+<section class="drive" id="drive" data-smog="0">
+  <div class="drive__p">
+    <canvas id="car" width="1092" height="928" role="img" aria-label="Чёрная машина сзади: густой белый дым из трубы сменяется тонким голубым"></canvas>
+    <div class="in drive__t">
+      <p class="a">Так выхлоп выглядит сейчас</p>
+      <p class="b">А к такому мы идём</p>
+    </div>
+    <p class="src drive__s">Графика из ролика «ЭКО-H₂ Систем»</p>
+  </div>
+</section>
+
+<section class="s" id="unit" data-smog="0">
+  <div class="in unit">
+    <div class="unit__p rise"><img src="media/generator.webp" width="900" height="1358" alt="Водородный генератор H2system: чёрный металлический корпус с логотипом и указателем уровня воды"></div>
+    <div class="rise">
+      <h2>Водородный генератор под капотом</h2>
+      <p class="lead">Делает газ из дистиллированной воды прямо в машине и подаёт его в двигатель вместе с воздухом. Сам двигатель не переделывают.</p>
+      <dl class="spec">
+        <div><dt>Топливо</dt><dd>бензин, дизель, газ</dd></div>
+        <div><dt>Место</dt><dd>под капотом, в салоне или багажном отсеке</dd></div>
+        <div><dt>Комплект</dt><dd>генератор, баблер, блок управления, реле, проводка, шланги</dd></div>
+        <div><dt>Модели</dt><dd>ВГА-90, ВГА-120, ВГА-240</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="s how" id="how" data-smog="0">
+  <video class="wire" src="media/wire.mp4" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="in">
+    <h2 class="rise">От воды до цилиндра</h2>
+    <div class="how__b">
+      <div class="steps" role="group" aria-label="Этапы работы">
+        <button type="button" data-t="В корпус заливают дистиллированную воду с небольшим количеством щёлочи. На 5000 км уходит около половины литра.">Вода</button>
+        <button type="button" data-t="Ток от бортовой сети делит воду на водород и кислород. Генератор работает только при заведённом двигателе, подачу газа держит блок управления.">Генератор</button>
+        <button type="button" data-t="Газ проходит через баблер. Это водяной затвор между генератором и двигателем.">Баблер</button>
+        <button type="button" data-t="Шланг врезают после воздушного фильтра. Двигатель сразу забирает газ, поэтому он не копится и не хранится.">Впуск</button>
+        <button type="button" data-t="Водород сгорает в цилиндре вместе с обычным топливом. По данным производителя, смесь горит полнее, и вредных веществ в выхлопе становится меньше.">Двигатель</button>
+      </div>
+      <p class="say" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="panel" data-smog="0">
+  <div class="in">
+    <div class="dash rise">
+      <div class="dash__h">
+        <img src="media/logo-dark.svg" alt="H2system" width="600" height="324">
+        <h2>Панель автомобиля</h2>
+        <div class="chips" role="group" aria-label="Тип техники">
+          <button type="button" data-v="2" data-l="9" data-k="1200" data-p="87.9">Легковая</button>
+          <button type="button" data-v="4.5" data-l="15" data-k="1500" data-p="87.9">Внедорожник</button>
+          <button type="button" data-v="9" data-l="28" data-k="4000" data-p="99.9">Автобус</button>
+          <button type="button" data-v="11.8" data-l="38" data-k="4000" data-p="99.9">Самосвал</button>
+        </div>
+      </div>
+      <div class="dash__g">
+        <div class="t t-in">
+          <label>Двигатель <output id="o-v"></output><input id="v" type="range" min="1" max="16" step="0.1"></label>
+          <label>Расход на 100 км <output id="o-l"></output><input id="l" type="range" min="4" max="60" step="1"></label>
+          <label>Пробег в месяц <output id="o-k"></output><input id="k" type="range" min="200" max="10000" step="100"></label>
+          <label>Цена топлива <output id="o-p"></output><input id="p" type="range" min="40" max="140" step="0.1"></label>
+          <label class="hot">Снижение расхода <output id="o-s"></output><input id="s" type="range" min="0" max="40" step="1" value="15"></label>
+        </div>
+        <div class="t t-g">
+          <h3>Подходит модель</h3>
+          <svg viewBox="0 0 240 150" aria-hidden="true"><path class="g0" d="M24 128a96 96 0 0 1 192 0" pathLength="100"/><path class="g1" id="arc" d="M24 128a96 96 0 0 1 192 0" pathLength="100"/></svg>
+          <div class="t-g__v"><b id="model"></b><span id="gas"></span></div>
+        </div>
+        <div class="t t-s" aria-live="polite">
+          <h3>Меньше на топливо в месяц</h3>
+          <b class="big" id="som"></b>
+          <p id="lit"></p>
+        </div>
+        <div class="t t-c">
+          <h3>Обслуживание</h3>
+          <p><b id="water"></b> воды долить за месяц</p>
+          <p><b id="change"></b> до полной замены воды</p>
+        </div>
+        <div class="t t-k">
+          <h3>Данные производителя</h3>
+          <ul>
+            <li><b>до 80%</b><span>меньше CO и NOx</span></li>
+            <li><b>до 40%</b><span>меньше расход</span></li>
+            <li><b>до 25%</b><span>больше мощность</span></li>
+            <li><b>2500+</b><span>машин с установкой</span></li>
+          </ul>
+        </div>
+        <div class="t t-a" id="live">
+          <div class="t-a__h"><h3>Воздух в Бишкеке, PM2.5 за сутки</h3><p id="now"></p></div>
+          <div class="bars" id="bars"></div>
+          <div class="t-a__f"><span id="from"></span><span id="to"></span></div>
+        </div>
+      </div>
+      <p class="src">Экономию считаем по проценту, который вы выбрали. Реальную покажет замер до и после установки. Топливо: средняя цена в Бишкеке, <a href="https://kaktus.media/doc/558949_ceny_na_gsm_22_dekabria_v_regionah_i_stolice._gde_benzin_deshevle.html" target="_blank" rel="noopener">kaktus.media, 22 декабря</a>. Воздух: расчётная модель <a href="https://open-meteo.com/en/docs/air-quality-api" target="_blank" rel="noopener">Open-Meteo</a>, датчики могут показывать другое.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fleet" id="fleet" data-smog="0">
+  <canvas class="amb" width="24" height="24" aria-hidden="true"></canvas>
+  <div class="stage"><video muted playsinline preload="none"></video><video muted playsinline preload="none"></video></div>
+  <div class="in fleet__t">
+    <h2>Уже стоит на технике</h2>
+    <div class="list" role="group" aria-label="Видео установок">
+      <button type="button" data-f="kamaz">Самосвал КамАЗ</button>
+      <button type="button" data-f="bus">Автобус</button>
+      <button type="button" data-f="tractor">Трактор Case IH</button>
+      <button type="button" data-f="suv">Внедорожник Tank</button>
+      <button type="button" data-f="van" data-w="1">Микроавтобус Mercedes</button>
+      <button type="button" data-f="flame">Горение газа на стенде</button>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="docs" data-smog="0">
+  <div class="in">
+    <h2 class="rise">Документы и бренды</h2>
+    <div class="docs">
+      <article class="plate rise">
+        <h3>Сертификат соответствия КР</h3>
+        <p>Выдан Бишкекским центром испытаний, сертификации и метрологии на партию генераторов.</p>
+        <dl class="spec">
+          <div><dt>Номер</dt><dd>KG 417/ОС.БЦИСМ.1.RU.01.16183</dd></div>
+          <div><dt>Модели</dt><dd>ВГА-90, ВГА-120, ВГА-240</dd></div>
+          <div><dt>Действует</dt><dd>до 18 июня 2027 года</dd></div>
+        </dl>
+      </article>
+      <article class="plate rise">
+        <h3>ISO 9001:2015</h3>
+        <p>Система менеджмента качества производителя, ИП&nbsp;Цуканов&nbsp;В.&nbsp;В., Рязань.</p>
+        <dl class="spec">
+          <div><dt>Номер</dt><dd>ST.RU.0001.P44126</dd></div>
+          <div><dt>Область</dt><dd>производство и реализация генераторов</dd></div>
+          <div><dt>Действует</dt><dd>до 29 июля 2028 года</dd></div>
+        </dl>
+      </article>
+    </div>
+    <ul class="marks rise">
+      <li><img src="media/logo-dark.svg" alt="H2system" style="height:74px"><span>генераторы</span></li>
+      <li><img src="media/m-eco.png" alt="ЭКО-H2 Систем" style="height:84px"><span>водородные системы</span></li>
+      <li><img src="media/m-sputnik.png" alt="Sputnik.S" style="height:22px"><span>MAF/MAP корректор</span></li>
+      <li><img src="media/m-gk.png" alt="ГК-Стандарт" style="height:40px"><span>сертификация ISO</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="s end" id="contact" data-bg="mount" data-smog="0">
+  <div class="in rise">
+    <img class="end__l" src="media/logo-dark.svg" alt="H2system" width="600" height="324">
+    <h2>Вернём Бишкеку горы</h2>
+    <div class="end__b">
+      <div>
+        <a class="btn" href="https://wa.me/996552004477" target="_blank" rel="noopener">Написать в WhatsApp</a>
+        <a class="btn btn--line" href="tel:+996703770044">+996 703 77 00 44</a>
+        <a class="btn btn--line" href="mailto:bekspartak75@mail.ru">bekspartak75@mail.ru</a>
+      </div>
+      <p>ИП Беккир Спартак, Бишкек<br>H2system в Кыргызстане</p>
+    </div>
+    <p class="src">Фото Бишкека: Nikolai Bulykin, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru" target="_blank" rel="noopener">CC BY-SA 4.0</a>, с цветокоррекцией: <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%A7%D1%83%D0%B9_%D0%B8_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg" target="_blank" rel="noopener">Чуй и Киевская</a>, <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%96%D0%B8%D0%B1%D0%B5%D0%BA_%D0%96%D0%BE%D0%BB%D1%83_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg" target="_blank" rel="noopener">Жибек Жолу</a>, <a href="https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D0%B2%D0%B8%D0%B4_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%D0%BE%D1%82_%D0%9D%D0%BE%D0%B3%D0%B0%D0%B9%D0%B1%D0%B0%D1%8F.jpg" target="_blank" rel="noopener">вид от Ногайбая</a>. Смог на первых слайдах добавлен графикой.</p>
+  </div>
+</section>
+</main>
+
+<script src="scene.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
