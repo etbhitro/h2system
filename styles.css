@@ -81,7 +81,7 @@ b { font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
 .facts b { display: block; font-size: clamp(24px, 2.4vw, 36px); line-height: 1.1; margin-bottom: 6px; }
 
 /* Переход: машина на бесконечном чёрном */
-.drive { height: 260vh; position: relative; background: #000; }
+.drive { height: 190vh; position: relative; background: #000; }
 .drive::before { content: ""; position: absolute; left: 0; right: 0; top: -24vh; height: 24.1vh; background: linear-gradient(transparent, #000); pointer-events: none; }
 #unit::before { content: ""; position: absolute; inset: 0 0 auto; height: 40vh; background: linear-gradient(#000, transparent); }
 #unit > .in { position: relative; }
@@ -227,6 +227,7 @@ input[type=range]::-moz-range-thumb { width: 14px; height: 24px; background: #ff
   .mix .hot { padding: 19px 20px; }
   .mix b { margin: 0; font-size: 24px; }
   #car { right: auto; left: 50%; top: 38%; height: auto; width: 138vw; transform: translate(-50%, -50%); }
+  .drive { height: 165vh; }
   .drive__t p { top: auto; bottom: 13vh; transform: none; }
   .unit__p img { height: 42vh; }
   .wire { width: 190vw; top: 40%; }
